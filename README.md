@@ -22,6 +22,11 @@ A token can be:
 - A `number` or part of a number
 - `Spaces` or combinations of characters
 
+<p align="center">
+  <img src="./illustrations/llm-tokens.gif" alt="LLM Tokens" width="600" />
+</p>
+
+
 ## Context window
 
 Imagine you're talking to someone, but they have a very specific kind of memory. They can only remember the last X minutes of a conversation. Everything before that? Gone. Forgotten.
