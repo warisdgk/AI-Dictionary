@@ -45,6 +45,8 @@ It's the total amount of text measured in tokens that an AI model <br> can see a
 
 It decides how random or predictable the output will be. 
 
+<img align="right" src="./illustrations/llm_temperature_fast.gif" alt="LLM Temperature" width="500" />
+
 >You can call it a creative control knob for a particular LLM
 
 Low temperature (closer to 0) = the AI plays it safe.
