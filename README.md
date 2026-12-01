@@ -5,7 +5,10 @@ A place that holds all the new sparkling and shiny `AI-related` terms + Concepts
 
 ---
 
-## Tokens
+## LLM-Token
+
+<img align="right" src="./illustrations/llm-tokens.gif" alt="LLM Tokens" width="500" />
+
 A token is a small unit of information processed by a particular type of AI language model, commonly known as a Large Language Model (LLM). A language model is a computer system trained to recognize patterns in language and generate human-like text.
 
 When we provide text as input, the LLM first breaks it down into smaller units called tokens. These tokens can represent whole words, parts of words, or even individual characters. Each token is then assigned a numerical representation that the model can process mathematically.
@@ -21,10 +24,6 @@ A token can be:
 - Punctuation: `?`, `!`, `,`
 - A `number` or part of a number
 - `Spaces` or combinations of characters
-
-<p align="center">
-  <img src="./illustrations/llm-tokens.gif" alt="LLM Tokens" width="600" />
-</p>
 
 
 ## Context window
