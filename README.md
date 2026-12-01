@@ -31,11 +31,11 @@ A token can be:
 
 <img align="right" src="./illustrations/context-window.gif" alt="LLM Tokens" width="500" />
 
-Imagine you're talking to someone, but they have a very specific kind of memory. They can only remember the last X minutes of a conversation. Everything before that? Gone. Forgotten.
+Imagine you're talking to someone, but they have a very specific <br> kind of memory. They can only remember the last X minutes of a conversation. Everything before that? Gone. Forgotten.
 
 That's a context window.
 
-It's the total amount of text measured in tokens that an AI model can see and consider at one time. This includes everything: your instructions, the conversation history, any documents you've shared, and the model's own replies.
+It's the total amount of text measured in tokens that an AI model <br> can see and consider at one time. This includes everything: your instructions, the conversation history, any documents <br> you've shared, and the model's own replies.
 
 >Most AI Agents now normally can process tokens up to +1 Million
 
