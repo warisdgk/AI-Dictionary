@@ -63,7 +63,9 @@ If you're using AI for creative tasks such as writing fiction, brainstorming, ge
 
 ## Hallucination
 
-AI Hallucination happens when an Artificial Intelligence (AI) system gives information that sounds correct and confident but is actually false, inaccurate, or made up.
+AI Hallucination happens when an Artificial Intelligence (AI) system <br> 
+<img align="right" src="./illustrations/llm-hallucination.gif" alt="LLM Hallucination" width="500" />
+gives information that sounds correct and confident but is actually false, inaccurate, or made up.
 
 In simple words, AI hallucination means AI makes up an answer instead of providing the correct information.
 
@@ -75,11 +77,17 @@ So when an AI doesn't know something, it doesn't say "I don't know." It generate
 
 ## RAG (Retrieval-Augmented Generation)
 
-It is an AI technique that allows an AI model to retrieve information from external documents, databases, or knowledge sources as a context before generating an answer.
+<img align="right" src="./illustrations/llm-rag.gif" alt="RAG" width="500" />
+
+It is an AI technique that allows an AI model to retrieve <br> information from external documents, databases, or knowledge sources as a context before generating an answer.
 
 RAG = AI + Your Data + Smart Search
 
 Instead of relying only on what the AI learned during training, RAG allows it to search relevant information and use that information to answer your questions.
+
+&nbsp;
+&nbsp;
+
 
 ## Agents
 
