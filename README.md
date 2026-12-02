@@ -65,29 +65,29 @@ If you're using AI for creative tasks such as writing fiction, brainstorming, ge
 
 AI Hallucination happens when an Artificial Intelligence (AI) system <br> 
 <img align="right" src="./illustrations/llm-hallucination.gif" alt="LLM Hallucination" width="500" />
-gives information that sounds correct and confident but is actually false, inaccurate, or made up.
+gives information that sounds correct and confident but is <br> actually false, inaccurate, or made up.
 
 In simple words, AI hallucination means AI makes up an answer instead of providing the correct information.
 
 Example: You ask an AI about a book. It gives you a title, an author, a year, a plot summary all made up. The book doesn't exist. But the AI states it as if it's reading from Wikipedia.
 
-AI language models are not databases. They don't look up facts. They predict the next most likely token based on patterns they learned during training. They're autocomplete on a massive scale.
+AI language models are not databases. They don't look up <br> facts. They predict the next most likely token based on patterns they learned during training. They're autocomplete on a massive scale.
 
-So when an AI doesn't know something, it doesn't say "I don't know." It generates what sounds like a correct answer because that's literally what it was trained to do.
+So when an AI doesn't know something, it doesn't say <br> "I don't know." It generates what sounds like a correct answer because that's literally what it was trained to do.
 
 ## RAG (Retrieval-Augmented Generation)
 
 <img align="right" src="./illustrations/llm-rag.gif" alt="RAG" width="500" />
 
-It is an AI technique that allows an AI model to retrieve <br> information from external documents, databases, or knowledge sources as a context before generating an answer.
+It is an AI technique that allows an AI model to retrieve <br> information from external documents, databases, or <br> knowledge sources as a context before generating an answer.
 
 RAG = AI + Your Data + Smart Search
 
-Instead of relying only on what the AI learned during training, RAG allows it to search relevant information and use that information to answer your questions.
+Instead of relying only on what the AI learned during training, <br>RAG allows it to search relevant information and use that <br> information to answer your questions.
 
 &nbsp;
+<br><br>
 &nbsp;
-
 
 ## Agents
 
