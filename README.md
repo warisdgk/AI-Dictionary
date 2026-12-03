@@ -1,9 +1,11 @@
-# Illustrative AI-Dictionary
-A place that holds all the new sparkling and shiny `AI-related` terms + Concepts.
+<div align="center">
+  <img src="./illustrations/icon.gif" alt="Logo" width="100" />
+  <h1>Illustrative AI-Dictionary</h1>
+  <p>A place that holds all the new sparkling and shiny <b>AI-related<b> terms & Concepts.<br>
+  This is not an exhaustive list of all the terms, but rather the ones I found useful during my learning journey!!!</p>
+</div>
 
->This is not an exhaustive list of all the terms, but rather the ones I found useful during my learning journey!!!
-
----
+<br><br><br>
 
 ## LLM (Large Language Model)
 
