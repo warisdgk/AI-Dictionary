@@ -11,11 +11,9 @@ LLM stands for Large Language Model. It is a type of Artificial Intelligence (AI
 
 In simple terms, an LLM is an AI system trained on enormous amounts of text and other language data so it can communicate with people, answer questions, write content, summarize information, and even generate computer code.
 
-| Term        | Contextual Meaning           |
-| ------------- |:-------------:|
-| Large      | It is trained on huge amounts of data and typically contains billions of parameters (internal numerical values). |
-| Language      | It works with human language, such as English, Urdu, Arabic, etc.      |
-| Model | It is a mathematical system that learns patterns from data and uses them to produce predictions and responses.      |
+> `Large` -> It is trained on huge amounts of data and typically contains billions of parameters (internal numerical values).<br>
+> `Language` -> It works with human language, such as English, Urdu, Arabic, etc.<br>
+> `Model` -> It is a mathematical system that learns patterns from data and uses them to produce predictions and responses.
 
 Examples: <br>
 `GPT` by OpenAI, `Gemini` by Google, `Claude` by Anthropic, `Llama` by Meta and `DeepSeek` by DeepSeek.
@@ -98,40 +96,59 @@ It is an AI technique that allows an AI model to retrieve information from exter
 
 RAG = AI + Your Data + Smart Search
 
-Instead of relying only on what the AI learned during training, <br>RAG allows it to search relevant information and use that <br> information to answer your questions.
+Instead of relying only on what the AI learned during training, RAG allows it to search relevant information and use that information to answer your questions.
 
-&nbsp;
-<br><br><br><br><br><br><br><br>
-&nbsp;
+#### RAG Related Terms
+
+`Knowledge Base:` 
+This is where the external information is stored. Examples: PDFs, Databases, Research Papers or Pilicy Documents.<br>
+`Chunking:`
+Large documents are divided into smaller pieces called chunks.<br>
+`Embeddings:` Embeddings convert text into numerical representations (vectors) that capture aspects of its meaning.<br>
+`Vector Database` A vector database stores and searches these numerical representations.<br>
+
 
 ## Agents
 
 <img align="right" src="./illustrations/agents.gif" alt="Agents" width="500" />
 
-An agent can take multiple steps and use tools to complete a task.
+AI Agents (Artificial Intelligence Agents) are AI-powered systems that can understand a goal, make decisions, plan steps, use tools, and take actions to accomplish a task with some degree of autonomy.
 
-For example, you could ask one to help resolve a refund. With the right access, it could find the order, check the refund policy, prepare a request, and ask for your approval before submitting it.
+Imagine you ask an AI:
 
-The basic process is: plan, act, check the result, and decide what to do next.
+"Plan a business trip from Karachi to Dubai next week."
 
-&nbsp;
-<br><br><br><br><br><br><br><br>
-&nbsp;
+A traditional LLM might:
+- Suggest airlines.
+- Recommend hotels.
+- Provide a travel itinerary.
+
+An AI Agent could potentially do much more:
+
+1. Search for available flights.
+2. Compare prices.
+3. Search for suitable hotels.
+4. Check your calendar.
+5. Prepare a travel itinerary.
+6. Ask for your approval before booking.
+7. Complete permitted bookings after approval.
+The key difference is that the agent can interact with external systems and perform multiple steps rather than simply generating text.
 
 ## Harness
 
 <img align="right" src="./illustrations/harness.gif" alt="Harness" width="500" />
 
-A raw AI model is like a brain trapped in a jar. It can think, but it cannot act on its own: it can't open Slack, send emails on your behalf, or even decide when it's time to stop.
+Harness (or Agent Harness) is the framework or surrounding infrastructure that controls, manages, and supports an AI Agent while it performs tasks.
 
-A harness is the software around the model that lets it do those things. It gives the model access to tools and information, manages permissions, and controls when it should retry, stop, or ask you for help.
+A raw AI model is like a brain trapped in a jar. It can think, but it cannot act on its own: it can't open Slack, send emails on your behalf, or even decide when it's time to stop.
 
 For a coding agent, the harness provides tools to read files, edit code, and run tests. It also manages the instructions and feedback the model receives.
 Two apps can use the same model and still perform differently because their harnesses give it different tools, instructions, and ways to check its work.
 
-&nbsp;
-<br><br><br><br><br><br><br><br>
-&nbsp;
+An AI Agent is the worker, while the Harness is the environment that manages how the worker operates.
+
+> #### Harness Engineering: 
+> It refers to designing, developing, testing, and improving the environment around an AI model so that agents can perform tasks reliably.
 
 ## MCP (Model Context Protocol)
 
