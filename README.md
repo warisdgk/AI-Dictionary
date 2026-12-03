@@ -45,7 +45,7 @@ It's the total amount of text measured in tokens that an AI model <br> can see a
 
 It decides how random or predictable the output will be. 
 
-<img align="right" src="./illustrations/llm_temperature_fast.gif" alt="LLM Temperature" width="500" />
+<img align="right" src="./illustrations/temperature.gif" alt="LLM Temperature" width="500" />
 
 >You can call it a creative control knob for a particular LLM
 
@@ -64,7 +64,7 @@ If you're using AI for creative tasks such as writing fiction, brainstorming, ge
 ## Hallucination
 
 AI Hallucination happens when an Artificial Intelligence (AI) system <br> 
-<img align="right" src="./illustrations/llm-hallucination.gif" alt="LLM Hallucination" width="500" />
+<img align="right" src="./illustrations/hallucination.gif" alt="LLM Hallucination" width="500" />
 gives information that sounds correct and confident but is <br> actually false, inaccurate, or made up.
 
 In simple words, AI hallucination means AI makes up an answer instead of providing the correct information.
@@ -77,7 +77,7 @@ So when an AI doesn't know something, it doesn't say <br> "I don't know." It gen
 
 ## RAG (Retrieval-Augmented Generation)
 
-<img align="right" src="./illustrations/llm-rag.gif" alt="RAG" width="500" />
+<img align="right" src="./illustrations/rag.gif" alt="RAG" width="500" />
 
 It is an AI technique that allows an AI model to retrieve <br> information from external documents, databases, or <br> knowledge sources as a context before generating an answer.
 
@@ -86,10 +86,12 @@ RAG = AI + Your Data + Smart Search
 Instead of relying only on what the AI learned during training, <br>RAG allows it to search relevant information and use that <br> information to answer your questions.
 
 &nbsp;
-<br><br>
+<br><br><br><br><br><br><br><br>
 &nbsp;
 
 ## Agents
+
+<img align="right" src="./illustrations/agents.gif" alt="Agents" width="500" />
 
 An agent can take multiple steps and use tools to complete a task.
 
@@ -97,7 +99,13 @@ For example, you could ask one to help resolve a refund. With the right access, 
 
 The basic process is: plan, act, check the result, and decide what to do next.
 
+&nbsp;
+<br><br><br><br><br><br><br><br>
+&nbsp;
+
 ## Harness
+
+<img align="right" src="./illustrations/harness.gif" alt="Harness" width="500" />
 
 A raw AI model is like a brain trapped in a jar. It can think, but it cannot act on its own: it can't open Slack, send emails on your behalf, or even decide when it's time to stop.
 
@@ -106,7 +114,13 @@ A harness is the software around the model that lets it do those things. It give
 For a coding agent, the harness provides tools to read files, edit code, and run tests. It also manages the instructions and feedback the model receives.
 Two apps can use the same model and still perform differently because their harnesses give it different tools, instructions, and ways to check its work.
 
+&nbsp;
+<br><br><br><br><br><br><br><br>
+&nbsp;
+
 ## MCP (Model Context Protocol)
+
+<img align="right" src="./illustrations/mcp.gif" alt="Model Context Protocol" width="500" />
 
 MCP is a standard way for AI models to communicate with external systems and use their capabilities.
 
