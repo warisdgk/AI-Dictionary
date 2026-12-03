@@ -60,9 +60,7 @@ It's the total amount of text measured in tokens that an AI model can see and co
 
 <img align="right" src="./illustrations/temperature.gif" alt="LLM Temperature" width="500" />
 
-It decides how random or predictable the output will be. 
-
->You can call it a creative control knob for a particular LLM
+It decides how random or predictable the output will be. You can call it a creative control knob for a particular LLM
 
 Low temperature (closer to 0) = the AI plays it safe.
 High temperature (closer to 1 or beyond) = the AI takes risks.
@@ -72,8 +70,8 @@ Here's a real example. Ask an AI to "complete the sentence: The cat sat on theâ€
 At low temperature, it almost always says "mat" or "floor." Predictable. Safe.
 At high temperature, it might say "philosophical dilemma" or "crumbling empire of Tuesday."
 
-If you're using AI for factual tasks such as summarizing, coding, extracting information, you want low temperature. The AI should be precise, not creative.
-If you're using AI for creative tasks such as writing fiction, brainstorming, generating marketing copy, increase the temperature. You want the unexpected.
+>If you're using AI for factual tasks such as summarizing, coding, extracting information, you want low temperature. The AI should be precise, not creative.
+>If you're using AI for creative tasks such as writing fiction, brainstorming, generating marketing copy, increase the temperature. You want the unexpected.
 
 
 ## Hallucination
