@@ -5,7 +5,7 @@ A place that holds all the new sparkling and shiny `AI-related` terms + Concepts
 
 ---
 
-## LLM-Token
+## Token
 
 
 <img align="right" src="./illustrations/llm-tokens.gif" alt="LLM Tokens" width="500" />
@@ -31,11 +31,11 @@ A token can be:
 
 <img align="right" src="./illustrations/context-window.gif" alt="LLM Tokens" width="500" />
 
-Imagine you're talking to someone, but they have a very specific <br> kind of memory. They can only remember the last X minutes of a conversation. Everything before that? Gone. Forgotten.
+Imagine you're talking to someone, but they have a very specific kind of memory. They can only remember the last X minutes of a conversation. Everything before that? Gone. Forgotten.
 
 That's a context window.
 
-It's the total amount of text measured in tokens that an AI model <br> can see and consider at one time. This includes everything: your instructions, the conversation history, any documents <br> you've shared, and the model's own replies.
+It's the total amount of text measured in tokens that an AI model can see and consider at one time. This includes everything: your instructions, the conversation history, any documents <br> you've shared, and the model's own replies.
 
 >Most AI Agents now normally can process tokens up to +1 Million
 
@@ -43,9 +43,9 @@ It's the total amount of text measured in tokens that an AI model <br> can see a
 
 ## Temperature
 
-It decides how random or predictable the output will be. 
-
 <img align="right" src="./illustrations/temperature.gif" alt="LLM Temperature" width="500" />
+
+It decides how random or predictable the output will be. 
 
 >You can call it a creative control knob for a particular LLM
 
@@ -63,9 +63,9 @@ If you're using AI for creative tasks such as writing fiction, brainstorming, ge
 
 ## Hallucination
 
-AI Hallucination happens when an Artificial Intelligence (AI) system <br> 
 <img align="right" src="./illustrations/hallucination.gif" alt="LLM Hallucination" width="500" />
-gives information that sounds correct and confident but is <br> actually false, inaccurate, or made up.
+
+AI Hallucination happens when an Artificial Intelligence (AI) system gives information that sounds correct and confident but is <br> actually false, inaccurate, or made up.
 
 In simple words, AI hallucination means AI makes up an answer instead of providing the correct information.
 
@@ -79,7 +79,7 @@ So when an AI doesn't know something, it doesn't say <br> "I don't know." It gen
 
 <img align="right" src="./illustrations/rag.gif" alt="RAG" width="500" />
 
-It is an AI technique that allows an AI model to retrieve <br> information from external documents, databases, or <br> knowledge sources as a context before generating an answer.
+It is an AI technique that allows an AI model to retrieve information from external documents, databases, or knowledge sources as a context before generating an answer.
 
 RAG = AI + Your Data + Smart Search
 
