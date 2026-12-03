@@ -84,9 +84,11 @@ In simple words, AI hallucination means AI makes up an answer instead of providi
 
 Example: You ask an AI about a book. It gives you a title, an author, a year, a plot summary all made up. The book doesn't exist. But the AI states it as if it's reading from Wikipedia.
 
-AI language models are not databases. They don't look up <br> facts. They predict the next most likely token based on patterns they learned during training. They're autocomplete on a massive scale.
+AI language models are not databases. They don't look up facts. They predict the next most likely token based on patterns they learned during training. They're autocomplete on a massive scale.
 
 So when an AI doesn't know something, it doesn't say <br> "I don't know." It generates what sounds like a correct answer because that's literally what it was trained to do.
+
+> Retrieval-Augmented Generation (RAG) is one of the ways you can control Model Hallucination.
 
 ## RAG (Retrieval-Augmented Generation)
 
