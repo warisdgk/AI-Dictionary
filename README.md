@@ -5,6 +5,21 @@ A place that holds all the new sparkling and shiny `AI-related` terms + Concepts
 
 ---
 
+## LLM (Large Language Model)
+
+LLM stands for Large Language Model. It is a type of Artificial Intelligence (AI) designed to understand, process, and generate human language.
+
+In simple terms, an LLM is an AI system trained on enormous amounts of text and other language data so it can communicate with people, answer questions, write content, summarize information, and even generate computer code.
+
+| Term        | Contextual Meaning           |
+| ------------- |:-------------:|
+| Large      | It is trained on huge amounts of data and typically contains billions of parameters (internal numerical values). |
+| Language      | It works with human language, such as English, Urdu, Arabic, etc.      |
+| Model | It is a mathematical system that learns patterns from data and uses them to produce predictions and responses.      |
+
+Examples: <br>
+`GPT` by OpenAI, `Gemini` by Google, `Claude` by Anthropic, `Llama` by Meta and `DeepSeek` by DeepSeek.
+
 ## Token
 
 
@@ -35,7 +50,7 @@ Imagine you're talking to someone, but they have a very specific kind of memory.
 
 That's a context window.
 
-It's the total amount of text measured in tokens that an AI model can see and consider at one time. This includes everything: your instructions, the conversation history, any documents <br> you've shared, and the model's own replies.
+It's the total amount of text measured in tokens that an AI model can see and consider at one time. This includes everything: your instructions, the conversation history, any documents you've shared, and the model's own replies.
 
 >Most AI Agents now normally can process tokens up to +1 Million
 
