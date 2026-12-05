@@ -236,7 +236,28 @@ In AI engineering, the raw material is an idea or software requirement, and the 
 >[!IMPORTANT]
 > Dark does not mean there are no humans involved at all. Humans still define objectives, policies, security requirements and acceptable risk. Dark factories require strong automated testing, security controls, monitoring, rollback mechanisms and reliable verification. Otherwise, AI can produce and deploy incorrect software very quickly.
 
+## Evals
 
+<img align="right" src="./illustrations/evals.gif" alt="Evals" width="500" />
+
+> Evals (Evaluations) are tests used to measure how well an AI model, AI agent, or AI application performs a particular task.
+
+Think of Evals as the Quality Control (QC) department of AI.
+
+Just as software developers test traditional applications to find bugs, AI engineers use Evals to determine whether an AI system produces accurate, reliable, and useful results.
+
+<ins>Types of Evals:</ins><br><br>
+`Model Evals` -> Evaluate the performance of an AI model.
+Example: Which model answers business questions more accurately? <br>
+
+`Agent Evals` -> Evaluate an AI agent's ability to complete tasks.
+Example: Can an AI agent successfully book a meeting, send an email and update a calendar?<br>
+
+`System Evals` -> Evaluate the entire AI application, including the model, skills, tools, data and workflows.
+Example: Does your complete customer-support AI system resolve customer queries correctly?<br>
+
+`Regression Evals` -> Check whether a new update has broken something that previously worked.
+Example: You improve your AI assistant's email-writing skill. Regression tests check whether its customer-support answers still work correctly.
 
 
 
