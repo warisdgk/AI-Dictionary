@@ -90,39 +90,41 @@ At high temperature, it might say "philosophical dilemma" or "crumbling empire o
 
 In simple words, AI hallucination means AI makes up an answer instead of providing the correct information.
 
-Example: You ask an AI about a book. It gives you a title, an author, a year, a plot summary all made up. The book doesn't exist. But the AI states it as if it's reading from Wikipedia.
-
 AI language models are not databases. They don't look up facts. They predict the next most likely token based on patterns they learned during training. They're autocomplete on a massive scale.
 
-So when an AI doesn't know something, it doesn't say <br> "I don't know." It generates what sounds like a correct answer because that's literally what it was trained to do.
+So when an AI doesn't know something, it doesn't say "I don't know." It generates what sounds like a correct answer because that's literally what it was trained to do.
 
+<ins>Example:</ins><br>
+You ask an AI about a book. It gives you a title, an author, a year, a plot summary all made up. The book doesn't exist. But the AI states it as if it's reading from Wikipedia.
+
+>[!TIP]
 > Retrieval-Augmented Generation (RAG) is one of the ways you can control Model Hallucination.
 
 ## RAG (Retrieval-Augmented Generation)
 
 <img align="right" src="./illustrations/rag.gif" alt="RAG" width="500" />
 
-It is an AI technique that allows an AI model to retrieve information from external documents, databases, or knowledge sources as a context before generating an answer.
+> It is an AI technique that allows an AI model to retrieve information from external documents, databases, or knowledge sources as a context before generating an >answer.
 
 RAG = AI + Your Data + Smart Search
 
 Instead of relying only on what the AI learned during training, RAG allows it to search relevant information and use that information to answer your questions.
 
-#### RAG Related Terms
-
-`Knowledge Base:` 
-This is where the external information is stored. Examples: PDFs, Databases, Research Papers or Pilicy Documents.<br>
-`Chunking:`
-Large documents are divided into smaller pieces called chunks.<br>
-`Embeddings:` Embeddings convert text into numerical representations (vectors) that capture aspects of its meaning.<br>
-`Vector Database` A vector database stores and searches these numerical representations.<br>
+ <ins>RAG Related Terms</ins>
+ 
+`Knowledge Base:` -> This is where the external information is stored. Examples: PDFs, Databases, Research Papers or Pilicy Documents.<br>
+`Chunking` -> Large documents are divided into smaller pieces called chunks.<br>
+`Embeddings` -> Embeddings convert text into numerical representations (vectors) that capture aspects of its meaning.<br>
+`Vector Database` -> A vector database stores and searches these numerical representations.<br>
 
 
 ## Agents
 
 <img align="right" src="./illustrations/agents.gif" alt="Agents" width="500" />
 
-AI Agents (Artificial Intelligence Agents) are AI-powered systems that can understand a goal, make decisions, plan steps, use tools, and take actions to accomplish a task with some degree of autonomy.
+> AI Agents (Artificial Intelligence Agents) are AI-powered systems that can understand a goal, make decisions, plan steps, use tools, and take actions to >accomplish a task with some degree of autonomy.
+
+<ins>Example:</ins><br>
 
 Imagine you ask an AI:
 
@@ -142,13 +144,14 @@ An AI Agent could potentially do much more:
 5. Prepare a travel itinerary.
 6. Ask for your approval before booking.
 7. Complete permitted bookings after approval.
+
 The key difference is that the agent can interact with external systems and perform multiple steps rather than simply generating text.
 
 ## Harness
 
 <img align="right" src="./illustrations/harness.gif" alt="Harness" width="500" />
 
-Harness (or Agent Harness) is the framework or surrounding infrastructure that controls, manages, and supports an AI Agent while it performs tasks.
+> Harness (or Agent Harness) is the framework or surrounding infrastructure that controls, manages, and supports an AI Agent while it performs tasks.
 
 A raw AI model is like a brain trapped in a jar. It can think, but it cannot act on its own: it can't open Slack, send emails on your behalf, or even decide when it's time to stop.
 
@@ -157,24 +160,25 @@ Two apps can use the same model and still perform differently because their harn
 
 An AI Agent is the worker, while the Harness is the environment that manages how the worker operates.
 
-> #### Harness Engineering: 
-> It refers to designing, developing, testing, and improving the environment around an AI model so that agents can perform tasks reliably.
+> [!IMPORTANT]
+> `Harness Engineering` -> It refers to designing, developing, testing, and improving the environment around an AI model so that agents can perform tasks reliably.
 
 ## MCP (Model Context Protocol)
 
 <img align="right" src="./illustrations/mcp.gif" alt="Model Context Protocol" width="500" />
 
-MCP is a standard way for AI models to communicate with external systems and use their capabilities.
+> MCP is a standard way for AI models to communicate with external systems and use their capabilities.
 
 Think of MCP as a USB-C port for AI: instead of building a separate integration for every tool, applications can use a common protocol to connect.
-
-Example:
-Suppose you want an AI assistant to interact with GitHub. You need to expose GitHub capabilities via a standard MCP protocol so that an agent can communicate and understand without knowing how GitHub works at its core.
 
 MCP defines three important blocks:
 1. Actions the AI can execute
 2. Information the AI can read.
 3. Reusable prompt templates exposed by an MCP server.
+
+<ins>Example:</ins><br>
+
+Suppose you want an AI assistant to interact with GitHub. You need to expose GitHub capabilities via a standard MCP protocol so that an agent can communicate and understand without knowing how GitHub works at its core.
 
 
 
