@@ -180,6 +180,24 @@ MCP defines three important blocks:
 
 Suppose you want an AI assistant to interact with GitHub. You need to expose GitHub capabilities via a standard MCP protocol so that an agent can communicate and understand without knowing how GitHub works at its core.
 
+## Prompt
+
+<img align="right" src="./illustrations/prompt.gif" alt="Prompt" width="500" />
+
+> A prompt is the instruction, question, or information you give to an AI system to tell it what you want it to do.
+
+In simple words:
+A prompt is what you ask AI; the AI's response is what it generates based on your prompt.
+
+<ins>Type of Prompts:</ins>
+
+`Question prompt` -> Asking AI a question. Example: "What is machine learning?"<br>
+`Instruction prompt` -> Asking AI a question. Example: "What is machine learning?"<br>
+`Role-based prompt` -> Assigning AI a particular role. Example: "Act as an experienced English teacher and teach me grammar."<br>
+`Contextual prompt` -> Providing background information before asking a question. Example: "I am a beginner in programming. Explain Python in simple language."
+
+>[!TIP]
+>The quality of your prompt can significantly influence the quality of AI's response.
 
 
 
