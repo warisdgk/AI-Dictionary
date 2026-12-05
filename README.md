@@ -9,6 +9,8 @@
 
 ## LLM (Large Language Model)
 
+<img align="right" src="./illustrations/llm.gif" alt="LLM" width="500" />
+
 LLM stands for Large Language Model. It is a type of Artificial Intelligence (AI) designed to understand, process, and generate human language.
 
 In simple terms, an LLM is an AI system trained on enormous amounts of text and other language data so it can communicate with people, answer questions, write content, summarize information, and even generate computer code.
