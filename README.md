@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./illustrations/icon.gif" alt="Logo" width="100" />
+  <img src="./illustrations/dictionary-icon.gif" alt="Logo" width="100" />
   <h1>Illustrative AI-Dictionary</h1>
   <p>A place that holds all the new sparkling and shiny <b>AI-related<b> terms & Concepts.<br>
   This is not an exhaustive list of all the terms, but rather the ones I found useful during my learning journey!!!</p>
