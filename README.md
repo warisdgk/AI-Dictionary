@@ -199,10 +199,24 @@ A prompt is what you ask AI; the AI's response is what it generates based on you
 >[!TIP]
 >The quality of your prompt can significantly influence the quality of AI's response.
 
+## Skills
 
+<img align="right" src="./illustrations/skills.gif" alt="Skills" width="500" />
 
+> Reusable set of instructions, knowledge, and workflows that extends what the AI can accomplish.
 
+Think of a Skill as a specialized ability that makes an AI agent better at doing a particular job.
 
+In modern AI agent platforms, such as Claude, ChatGPT, and other agent frameworks, Skills can also refer to reusable packages of instructions and resources.
+
+An AI Skill typically combines several things:
+- Instructions: Teach the AI how to perform a task.
+- Knowledge: Provide relevant information, rules, or expertise.
+- Tools: Give the AI access to external capabilities when needed.
+- Workflow: Define the steps to complete a task.
+
+>[!TIP]
+>Think of an AI model as an employee, and Skills as that employee's job-specific operating manuals.
 
 
 
