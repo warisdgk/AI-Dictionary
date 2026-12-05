@@ -218,6 +218,23 @@ An AI Skill typically combines several things:
 >[!TIP]
 >Think of an AI model as an employee, and Skills as that employee's job-specific operating manuals.
 
+## Software Factories
+
+<img align="right" src="./illustrations/software-factories.gif" alt="Software Factories" width="500" />
+
+> Software Factories are systems or environments designed to produce software repeatedly, efficiently, and with a high degree of automation.
+
+The concept comes from traditional manufacturing factories, where raw materials enter a production line and finished products come out.
+
+In AI engineering, the raw material is an idea or software requirement, and the finished product is working software. The objective is to move from writing software manually toward engineering a repeatable software production system.
+
+<ins>Related Terms:</ins><br>
+
+`Dark Factory` -> A system or an environment where software is produced via automation without human involvement.<br>
+`Light Factory` -> A system or an environment where software is produced via automation with adequate human involvement in terms of accountability.
+
+>[!IMPORTANT]
+> Dark does not mean there are no humans involved at all. Humans still define objectives, policies, security requirements and acceptable risk. Dark factories require strong automated testing, security controls, monitoring, rollback mechanisms and reliable verification. Otherwise, AI can produce and deploy incorrect software very quickly.
 
 
 
