@@ -269,7 +269,8 @@ The word slop refers to something carelessly produced or of poor quality.
 
 AI Slop is not limited to images, videos, and articles. It is also a concern in AI-assisted software development.
 
-<ins>Example:<ins><br>
+<ins>Example:</ins><br>
+
 A developer asks an AI coding agent to build an application.
 
 The AI produces:
