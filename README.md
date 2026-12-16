@@ -2,7 +2,8 @@
   <img src="./illustrations/dictionary-icon.gif" alt="Logo" width="100" />
   <h1>Illustrative AI-Dictionary</h1>
   <p>A place that holds all the new sparkling and shiny <b>AI-related<b> terms & Concepts.<br>
-  This is not an exhaustive list of all the terms, but rather the ones I found useful during my learning journey!!!</p>
+  This is not an exhaustive list of all the terms, but rather the ones I found useful during my learning journey.<br><br>
+  <i>Note: The terms are intentionally not arranged alphabetically. Instead, they are organized from basic to advanced concepts that are easy to follow.</i></p>
 </div>
 
 <br><br><br>
